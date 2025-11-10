@@ -308,12 +308,12 @@ def realizar_emprestimo():
     l_linha = Label(frameDireita, width=400, height=1,anchor=NW, font=('Verdana 1 '), bg=co3, fg=co1)
     l_linha.grid(row=1, column=0, columnspan=3, sticky=NSEW)
 
-    l_id = Label(frameDireita, text="Digite o ID do usuário*", height=1,anchor=NW, font=(' Ivy 10'), bg=co1, fg=co4)
+    l_id = Label(frameDireita, text="Digite o ID do livro*", height=1,anchor=NW, font=(' Ivy 10'), bg=co1, fg=co4)
     l_id.grid(row=2, column=0, padx=5, pady=10, sticky=NSEW)
     e_id_usuario = Entry(frameDireita, width=25, justify='left',relief="solid")
     e_id_usuario.grid(row=2, column=1, pady=10, sticky=NSEW)
 
-    l_id = Label(frameDireita, text="Digite o ID do livro*",height=1,anchor=NW, font=(' Ivy 10'), bg=co1, fg=co4)
+    l_id = Label(frameDireita, text="Digite o ID do usuário*",height=1,anchor=NW, font=(' Ivy 10'), bg=co1, fg=co4)
     l_id.grid(row=3, column=0, padx=5, pady=5, sticky=NSEW)
     e_id_livro = Entry(frameDireita, width=25, justify='left',relief="solid")
     e_id_livro.grid(row=3, column=1, pady=5, sticky=NSEW)
